@@ -31,7 +31,7 @@ ref = "hana/daily-2026-11-18"
 name = "Towards Secure In-Vehicle Communication: Surveying CAN and Automotive Ethernet Threats, Standards, and Detection Techniques"
 url = "https://doi.org/10.23919/cje.2025.00.230"
 section = "Research Papers"
-reason = "Survey of CAN and automotive Ethernet threats, standards, and detection techniques (Li et al., Chinese Journal of Electronics 2026, 35(2): 625-650). Plausibly fits the Research Papers exception for well-executed surveys, but quality not yet assessed and the paper itself not opened from the sandbox. Revisit in the monthly discover pass."
+reason = "Survey of CAN and automotive Ethernet threats, standards, and detection techniques (Li et al., Chinese Journal of Electronics 2026, 35(2): 625-650). Plausibly fits the Research Papers exception for well-executed surveys, but quality not yet assessed and the paper itself not opened from the sandbox. On 2026-11-29 the DOI resolved to ieeexplore.ieee.org/document/11554557 (an excluded host, 202 challenge); no open copy found yet. Revisit in the monthly discover pass."
 date = "2026-11-18"
 ref = "hana/daily-2026-11-18"
 
@@ -67,3 +67,9 @@ reason = "Zenodo preprint published 2026-11-03 (v2): falsified OCPP MeterValues 
 date = "2026-11-23"
 ref = "hana/daily-2026-11-23"
 
+[[lead]]
+name = "From Mechanical Lock-Picking to Autonomous Driving Deception: A Comprehensive Review of Vehicle Attacks, Cyberattacks, and Defenses"
+url = "https://eprint.iacr.org/2026/1737"
+section = "Research Papers"
+reason = "Single-author survey (Lounis, IACR ePrint 2026/1737, August 2026, CC BY 4.0) with a four-way taxonomy: body and physical systems, access and engine start, electronic and software systems, ADAS and autonomy. Abstract page opened via WebFetch; the PDF answered curl with 403, so the full text and its quality against the survey exception were not assessed. eprint.iacr.org is an excluded host; prefer an arXiv or venue copy if one appears."
+date = "2026-11-29"
