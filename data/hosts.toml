@@ -79,7 +79,11 @@ allow = ["https://link.springer.com/article/10.1007/s11416-024-00522-4"]
 
 [[avoid]]
 host = "onlinelibrary.wiley.com"
-reason = "Answers automated clients with 403 (#10). www.wiley.com serves the same books and passes."
+reason = "Answers automated clients with 403 (#10)."
+
+[[avoid]]
+host = "www.wiley.com"
+reason = "Answers CI lychee with 403 (#91) while answering a sandbox curl with 200; link the books.google.com catalogue record for Wiley titles instead."
 
 [[avoid]]
 host = "oreilly.com"
@@ -146,7 +150,3 @@ reason = "Passed in every CI run; the venue's own open copy of USENIX papers."
 [[reliable]]
 host = "vanbulck.net"
 reason = "Passed in #8 as an author copy."
-
-[[reliable]]
-host = "www.wiley.com"
-reason = "Passed in #10, where onlinelibrary.wiley.com did not: the block is per host, not per publisher."
