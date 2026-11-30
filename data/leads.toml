@@ -67,3 +67,10 @@ reason = "Zenodo preprint published 2026-11-03 (v2): falsified OCPP MeterValues 
 date = "2026-11-23"
 ref = "hana/daily-2026-11-23"
 
+[[lead]]
+name = "can-dash-lab"
+url = "https://github.com/rdoromaljr/can-dash-lab"
+section = "CAN Bus Analysis"
+reason = "Virtual instrument cluster for CAN bus security training: Python/pygame simulator with 54 real vehicle profiles mined from opendbc DBCs, built to be attacked with CaringCaribou and can-utils, with guided injection/replay/fuzzing/DoS exercises. Opened and read 2026-11-30: substantial and well-documented, MIT-licensed, but created 2026-10-09 with 2 stars, 0 forks, 4 commits all on creation day and no push since, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has field use or a release track record."
+date = "2026-11-30"
+ref = "hana/daily-2026-11-30"
