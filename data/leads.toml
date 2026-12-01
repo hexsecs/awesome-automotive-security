@@ -74,3 +74,11 @@ section = "CAN Bus Analysis"
 reason = "Virtual instrument cluster for CAN bus security training: Python/pygame simulator with 54 real vehicle profiles mined from opendbc DBCs, built to be attacked with CaringCaribou and can-utils, with guided injection/replay/fuzzing/DoS exercises. Opened and read 2026-11-30: substantial and well-documented, MIT-licensed, but created 2026-10-09 with 2 stars, 0 forks, 4 commits all on creation day and no push since, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has field use or a release track record."
 date = "2026-11-30"
 ref = "hana/daily-2026-11-30"
+
+[[lead]]
+name = "NexusCAN"
+url = "https://github.com/kadirtunc/NexusCAN"
+section = "CAN Bus Analysis"
+reason = "Rust/Tauri CAN and CAN FD analyzer with DBC studio, UDS diagnostics workbench, reverse-engineering tools and an MCP server. Opened and read 2026-12-01: substantial and well-documented with 100 commits and 6 releases, but created 2026-04-16 with 21 stars, 0 watchers and 5 forks, still in v0.1 preview, so no adoption signal yet; overlaps the listed CANExplorer, SavvyCAN and Cabana. Revisit once it has field use or a release track record."
+date = "2026-12-01"
+ref = "hana/daily-2026-12-01"
