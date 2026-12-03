@@ -82,3 +82,19 @@ section = "CAN Bus Analysis"
 reason = "Rust/Tauri CAN and CAN FD analyzer with DBC studio, UDS diagnostics workbench, reverse-engineering tools and an MCP server. Opened and read 2026-12-01: substantial and well-documented with 100 commits and 6 releases, but created 2026-04-16 with 21 stars, 0 watchers and 5 forks, still in v0.1 preview, so no adoption signal yet; overlaps the listed CANExplorer, SavvyCAN and Cabana. Revisit once it has field use or a release track record."
 date = "2026-12-01"
 ref = "hana/daily-2026-12-01"
+
+[[lead]]
+name = "WeepingCAN-Simulator"
+url = "https://github.com/Posor/WeepingCAN-Simulator"
+section = "CAN Bus Analysis"
+reason = "Discrete-event pure-Python simulation of CAN error confinement (TEC/REC, error-active/passive/bus-off) comparing the classic Cho & Shin bus-off attack with the stealthy WeepingCAN attack against a rule-based IDS, with four experiments and generated results. Opened and read 2026-12-03: focused and well-documented, but created 2026-12-02 with 1 star, 0 forks, 8 commits and no license, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-03"
+ref = "hana/daily-2026-12-03"
+
+[[lead]]
+name = "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions"
+url = "https://arxiv.org/abs/2611.35033"
+section = "Research Papers"
+reason = "Jones et al., arXiv 25 Nov 2026, accepted in Vehicular Communications 2026: 62-page survey mapping the in-vehicle attack lifecycle (entry points, methodologies, impacts, mitigations) across four representative attack chains including the Jeep Cherokee and 2024 Kia compromises. Plausibly fits the Research Papers exception for well-executed surveys, but quality not yet assessed and the full text not read. Revisit in the monthly discover pass."
+date = "2026-12-03"
+ref = "hana/daily-2026-12-03"
