@@ -91,10 +91,3 @@ reason = "Discrete-event pure-Python simulation of CAN error confinement (TEC/RE
 date = "2026-12-03"
 ref = "hana/daily-2026-12-03"
 
-[[lead]]
-name = "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions"
-url = "https://arxiv.org/abs/2611.35033"
-section = "Research Papers"
-reason = "Jones et al., arXiv 25 Nov 2026, accepted in Vehicular Communications 2026: 62-page survey mapping the in-vehicle attack lifecycle (entry points, methodologies, impacts, mitigations) across four representative attack chains including the Jeep Cherokee and 2024 Kia compromises. Plausibly fits the Research Papers exception for well-executed surveys, but quality not yet assessed and the full text not read. Revisit in the monthly discover pass."
-date = "2026-12-03"
-ref = "hana/daily-2026-12-03"
