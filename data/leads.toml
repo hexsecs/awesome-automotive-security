@@ -91,3 +91,11 @@ reason = "Discrete-event pure-Python simulation of CAN error confinement (TEC/RE
 date = "2026-12-03"
 ref = "hana/daily-2026-12-03"
 
+
+[[lead]]
+name = "xaloqi-testlab-core"
+url = "https://github.com/Xaloqi/xaloqi-testlab-core"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-04: free Apache-2.0 Python UDS (ISO 14229) client, stateful ECU simulator with AES-CMAC SecurityAccess, and YAML campaign runner, published on PyPI with 13 releases. Substantial and well-documented, but created 2026-08-27 with 5 stars, 0 forks, and no adoption signal yet; real CAN/DoIP transports are a paid Pro tier, so the free core is virtual-transport only. Revisit once it has field use or a release track record."
+date = "2026-12-04"
+ref = "hana/daily-2026-12-04"
