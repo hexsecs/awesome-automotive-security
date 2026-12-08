@@ -99,3 +99,27 @@ section = "Diagnostic Tools"
 reason = "Opened and read 2026-12-04: free Apache-2.0 Python UDS (ISO 14229) client, stateful ECU simulator with AES-CMAC SecurityAccess, and YAML campaign runner, published on PyPI with 13 releases. Substantial and well-documented, but created 2026-08-27 with 5 stars, 0 forks, and no adoption signal yet; real CAN/DoIP transports are a paid Pro tier, so the free core is virtual-transport only. Revisit once it has field use or a release track record."
 date = "2026-12-04"
 ref = "hana/daily-2026-12-04"
+
+[[lead]]
+name = "Havne"
+url = "https://github.com/erickramer42/havne"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-08: OBD-II and UDS scan tool and data logger (live gauges, whole-car module reads, DTCs by name, ECU memory dumps, plugins) over J2534, ELM327 and SocketCAN, with a fuzzed protocol core, signed releases and SBOM; v0.9.1 released 2026-12-06. Substantial and well-engineered, but created 2026-09-29 with 12 stars, 0 forks, and self-described as experimental and tested on one car, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-08"
+ref = "hana/daily-2026-12-08"
+
+[[lead]]
+name = "VAGFlasher"
+url = "https://github.com/dspl1236/VAGFlasher"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2026-12-08: open-source VAG ECU/TCU flash tool (ME7/ME17/MED9/EDC17) over J2534, K-line and CAN/ISO-TP, with K-line flash bench-verified 2026-12-03 on a real ME7.5 ECU and security-access work in progress. Substantial and bench-tested, but created 2026-04-15 with 33 stars, 3 forks, and no adoption signal yet; its headline use is flashing (tuning-adjacent) with the security-relevant read/dump and security-access paths still provisional. Revisit once it has field use or a security track record."
+date = "2026-12-08"
+ref = "hana/daily-2026-12-08"
+
+[[lead]]
+name = "Osvanta Bus Log Analyzer"
+url = "https://github.com/osvanta/bus-log-analyzer"
+section = "CAN Bus Analysis"
+reason = "Opened and read 2026-12-08: portable Windows/Linux tool for loading CAN measurement files (BLF, MDF/MF4, CSV), decoding signals with or without DBC databases and plotting them interactively; formerly CANScope, repository moved August 2026. Substantial and actively maintained, but created 2026-04-17 with 29 stars, 7 forks, and no adoption signal yet; overlaps the listed SavvyCAN, CANExplorer and Cabana, with the measurement-file workflow as its distinct angle. Revisit once it has field use or a release track record."
+date = "2026-12-08"
+ref = "hana/daily-2026-12-08"
