@@ -123,3 +123,19 @@ section = "CAN Bus Analysis"
 reason = "Opened and read 2026-12-08: portable Windows/Linux tool for loading CAN measurement files (BLF, MDF/MF4, CSV), decoding signals with or without DBC databases and plotting them interactively; formerly CANScope, repository moved August 2026. Substantial and actively maintained, but created 2026-04-17 with 29 stars, 7 forks, and no adoption signal yet; overlaps the listed SavvyCAN, CANExplorer and Cabana, with the measurement-file workflow as its distinct angle. Revisit once it has field use or a release track record."
 date = "2026-12-08"
 ref = "hana/daily-2026-12-08"
+
+[[lead]]
+name = "CANTXSec: A Deterministic Intrusion Detection and Prevention System for CAN Bus Monitoring ECU Activations"
+url = "https://arxiv.org/abs/2505.09384"
+section = "Research Papers"
+reason = "Donadel et al., ACNS 2025 (peer-reviewed): first deterministic CAN intrusion detection and prevention system based on physical ECU activations, with 100% detection and prevention on a physical testbed and code at github.com/donadelden/CANTXSec (7 stars, no license, last push 2025-05-30). arXiv abstract and Springer page opened; 4 citations per Springer, so influence against the Research Papers bar is not yet visible. Revisit once cited or adopted."
+date = "2026-12-09"
+ref = "hana/daily-2026-12-09"
+
+[[lead]]
+name = "CAN Security Lab"
+url = "https://github.com/joaogomes7777/can-security-lab"
+section = "Learning Resources"
+reason = "Opened and read 2026-12-09: software-only CAN security lab, a C++ ECU on SocketCAN vcan with UDS, SecOC, seed/key sniffing, speed spoofing and door replay attacks, a frequency-based IDS and a mutational UDS fuzzer, with 29 tests and CI. Substantial and well-documented, MIT-licensed, but created 2026-11-27 with 0 stars, 0 forks and no releases, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has field use or a release track record."
+date = "2026-12-09"
+ref = "hana/daily-2026-12-09"
