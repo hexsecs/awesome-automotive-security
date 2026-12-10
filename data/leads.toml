@@ -139,3 +139,19 @@ section = "Learning Resources"
 reason = "Opened and read 2026-12-09: software-only CAN security lab, a C++ ECU on SocketCAN vcan with UDS, SecOC, seed/key sniffing, speed spoofing and door replay attacks, a frequency-based IDS and a mutational UDS fuzzer, with 29 tests and CI. Substantial and well-documented, MIT-licensed, but created 2026-11-27 with 0 stars, 0 forks and no releases, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has field use or a release track record."
 date = "2026-12-09"
 ref = "hana/daily-2026-12-09"
+
+[[lead]]
+name = "Caruspex"
+url = "https://github.com/SenseiIssei/Caruspex"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-10: free MIT-licensed vehicle diagnostics app (OBD-II and UDS to every control unit, DoIP, BMW ENET, K-Line byte-level, Tesla CAN listening, EV battery health) over ELM327/J2534/SLCAN/SocketCAN, in Rust with a Tauri 2 interface, 18 languages. Substantial and actively maintained, but created 2026-10-15 with 15 stars, 5 forks, and no adoption signal yet; its purpose is general owner diagnostics (read/clear fault codes, live data) rather than security testing, so the security-tooling case is unproven. Revisit once it has field use or a security track record."
+date = "2026-12-10"
+ref = "hana/daily-2026-12-10"
+
+[[lead]]
+name = "EVSEFuzz: A Tool for Automated Testing of Protocol Implementations"
+url = "https://arxiv.org/abs/2610.32902"
+section = "Research Papers"
+reason = "arXiv preprint 23 Oct 2026 (Gumaste et al.): automatically builds protocol fuzzers from JSON/XML message schemas and reports two CVEs found across open- and closed-source OCPP implementations. Abstract page opened (HTTP 200); no public code repository is linked from the paper, and as an unreviewed preprint it is too new to judge influence against the Research Papers bar. Revisit once peer-reviewed or cited, or once code is public."
+date = "2026-12-10"
+ref = "hana/daily-2026-12-10"
