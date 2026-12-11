@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The PR link check diffs against the base branch.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -40,15 +43,34 @@ jobs:
           echo "excludes=$flags" >> "$GITHUB_OUTPUT"
           echo "lychee exclusions: $flags"
 
-      - name: Check links changed in this PR
+      # Only the lines this PR adds to README.md are link-checked here. Checking
+      # the whole README on every PR made the daily sweep fail on whichever of
+      # its ~300 hosts was slow that morning (media.defcon.org HTTP/2 errors,
+      # zenodo 408s, autosec.org timeouts), none of them touched by the PR.
+      # The weekly link-check.yml still covers every link.
+      - name: Collect lines this PR adds to README.md
+        id: added
         if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          mkdir -p .pr-links
+          git diff --unified=0 "origin/${BASE_REF}...HEAD" -- README.md \
+            | sed -n 's/^+\([^+]\)/\1/p' > .pr-links/added.md
+          count=$(grep -cE 'https?://' .pr-links/added.md || true)
+          echo "count=${count:-0}" >> "$GITHUB_OUTPUT"
+          echo "Lines with links added to README.md: ${count:-0}"
+          cat .pr-links/added.md
+
+      - name: Check links changed in this PR
+        if: github.event_name == 'pull_request' && steps.added.outputs.count != '0'
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress
             --max-retries 3
             --accept 200,206,429
-            --exclude-path LICENSE
             ${{ steps.hosts.outputs.excludes }}
-            README.md
+            .pr-links/added.md
           fail: true
