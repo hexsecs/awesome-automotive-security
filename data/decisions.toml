@@ -204,3 +204,11 @@ decision = "kept"
 reason = "Archived, but the artifact of the VehicleSec 2023 paper on V2X application spoofing, still the reference implementation for simulating BSM spoofing and falsification attacks on Veins; historically important under CONTRIBUTING.md criterion 5."
 date = "2026-11-26"
 ref = "#73"
+
+[[decision]]
+name = "Tesla-P4CAN-Ultra"
+url = "https://github.com/lipanlp/Tesla-P4CAN-Ultra"
+decision = "rejected"
+reason = "ESP32-P4 Tesla enhancement firmware whose headline features are feature unlocking and driver-assistance modification (R79 unlock, nag-killer, unlimited-distance summon, continuous Autopilot, TLSSC) rather than security tooling; out of scope under CONTRIBUTING.md criterion 2 on the same ground as the P4can-universal-unlock and T2CAN Universal Unlock rejections. No license."
+date = "2026-12-11"
+ref = "hana/daily-2026-12-11"

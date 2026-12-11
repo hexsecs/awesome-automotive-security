@@ -155,3 +155,11 @@ section = "Research Papers"
 reason = "arXiv preprint 23 Oct 2026 (Gumaste et al.): automatically builds protocol fuzzers from JSON/XML message schemas and reports two CVEs found across open- and closed-source OCPP implementations. Abstract page opened (HTTP 200); no public code repository is linked from the paper, and as an unreviewed preprint it is too new to judge influence against the Research Papers bar. Revisit once peer-reviewed or cited, or once code is public."
 date = "2026-12-10"
 ref = "hana/daily-2026-12-10"
+
+[[lead]]
+name = "Tesla Firmware, CAN, USB and Diagnostic Recovery Research"
+url = "https://github.com/ltomo2/tesla-firmware-can-usb-diagnostics-research"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2026-12-11: independent research notebook on Tesla vehicle computers, CAN messages, infotainment USB handling, diagnostic Ethernet, MCU recovery and the OdinMode/CoilShift aftermarket tools, with claims-and-evidence tracking that separates artifacts from hypotheses. Careful and well-structured, but created 2026-12-10 with 5 stars, 4 forks and no license, and its central questions are explicitly unresolved, so no adoption signal or settled finding yet. Revisit once it has field use or a confirmed result."
+date = "2026-12-11"
+ref = "hana/daily-2026-12-11"
