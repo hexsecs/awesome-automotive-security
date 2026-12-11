@@ -26,7 +26,7 @@ Read these rather than restating them here:
 python3 scripts/validate_list.py
 ```
 
-It must pass. CI also runs lychee over `README.md`, so open every new URL
+It must pass. CI also runs lychee over the links a PR adds, so open every new URL
 yourself before adding it: a URL you have not fetched is a CI round waiting to
 fail.
 
@@ -46,7 +46,7 @@ unreachable). Use it to choose where research effort goes.
 
 | What | Where | When | Does |
 | --- | --- | --- | --- |
-| Validate | `validate.yml` | PRs touching the list or `data/` | structure, host and decision checks; lychee on the README |
+| Validate | `validate.yml` | PRs touching the list or `data/` | structure, host and decision checks; lychee on links the PR adds |
 | Link check | `link-check.yml` | Mondays | lychee over everything; opens an issue on failure |
 | Health | `health.yml` | 15th of the month | `list_health.py`; opens an issue on unacknowledged findings |
 | Discovery | Routine, `prompts/discover.md` | 1st of the month | researches additions, drafts a PR |
