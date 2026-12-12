@@ -163,3 +163,27 @@ section = "Firmware and ECU Reverse Engineering"
 reason = "Opened and read 2026-12-11: independent research notebook on Tesla vehicle computers, CAN messages, infotainment USB handling, diagnostic Ethernet, MCU recovery and the OdinMode/CoilShift aftermarket tools, with claims-and-evidence tracking that separates artifacts from hypotheses. Careful and well-structured, but created 2026-12-10 with 5 stars, 4 forks and no license, and its central questions are explicitly unresolved, so no adoption signal or settled finding yet. Revisit once it has field use or a confirmed result."
 date = "2026-12-11"
 ref = "hana/daily-2026-12-11"
+
+[[lead]]
+name = "vehicle-security-lab"
+url = "https://github.com/subashjaganathan/vehicle-security-lab"
+section = "Learning Resources"
+reason = "Opened and read 2026-12-12: browser-based car-hacking simulator, beginner guide and slides from a DCG Coimbatore Meetup 2026 talk, covering ten simulated attacks (CAN replay/injection, keyless relay, UDS key programming, OTA tampering) and six defences (gateway filtering, SecOC, IDS, UWB distance bounding, signed OTA). Substantial and well-structured, but created 2026-12-04 with 27 stars, 2 forks and no license, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has field use or a release track record."
+date = "2026-12-12"
+ref = "hana/daily-2026-12-12"
+
+[[lead]]
+name = "ocpplint"
+url = "https://github.com/dnoe/ocpplint"
+section = "EV Charging Security"
+reason = "Opened and read 2026-12-12: zero-dependency OCPP 1.6-J and 2.0.1 virtual charger simulator, stateful trace linter, PII/secret redactor and conformance suite with a GitHub Action and MCP server. Substantial and MIT-licensed, but created 2026-12-10 with 1 star and 0 forks, so no adoption signal yet; its angle is protocol conformance rather than security testing, so the security-tooling case is unproven. Revisit once it has field use or a release track record."
+date = "2026-12-12"
+ref = "hana/daily-2026-12-12"
+
+[[lead]]
+name = "ContiTool (mqb_contitool)"
+url = "https://github.com/perkthefox/mqb_contitool"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2026-12-12: bench tool for Continental VAG MQB J533 gateways (Renesas RH850/F1L) covering CAN memory backup, component protection adaptation, engineering mode and SWaP/RSA-1024 certificates, with 157 stars and 51 forks since 2026-10-24, so adoption is not the question. Borderline on scope: the security-relevant gateway research is substantial, but the headline use is repair and feature activation, close to the unlock tools rejected under CONTRIBUTING.md criterion 2 and to PCM-Forge flagged in PR #94. Parked for the owner's call rather than decided in a daily sweep."
+date = "2026-12-12"
+ref = "hana/daily-2026-12-12"
