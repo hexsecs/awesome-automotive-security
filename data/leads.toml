@@ -187,3 +187,19 @@ section = "Firmware and ECU Reverse Engineering"
 reason = "Opened and read 2026-12-12: bench tool for Continental VAG MQB J533 gateways (Renesas RH850/F1L) covering CAN memory backup, component protection adaptation, engineering mode and SWaP/RSA-1024 certificates, with 157 stars and 51 forks since 2026-10-24, so adoption is not the question. Borderline on scope: the security-relevant gateway research is substantial, but the headline use is repair and feature activation, close to the unlock tools rejected under CONTRIBUTING.md criterion 2 and to PCM-Forge flagged in PR #94. Parked for the owner's call rather than decided in a daily sweep."
 date = "2026-12-12"
 ref = "hana/daily-2026-12-12"
+
+[[lead]]
+name = "AegisBus-SecOC"
+url = "https://github.com/Aymaan-28/AegisBus-SecOC"
+section = "CAN Bus Analysis"
+reason = "Opened and read 2026-12-13: MIT-licensed hardware-accelerated AUTOSAR SecOC (Profile 1 and 3) CAN 2.0B security gateway across STM32U585, ESP32 and STM32F103, with a substantial README. Distinct angle (open SecOC gateway hardware), but created 2026-12-10 with 0 stars and 0 forks, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-13"
+ref = "hana/daily-2026-12-13"
+
+[[lead]]
+name = "obd-mcp-esp32s3"
+url = "https://github.com/naxnax-hub/obd-mcp-esp32s3"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-13: MIT-licensed DIY OBD-II / ISO-TP / UDS diagnostic adapter (XIAO ESP32S3 + MCP2518FD) with a native MCP server over USB-C and Wi-Fi, with a substantial README. Distinct angle (agent-accessible diagnostic hardware), but created 2026-12-11 with 0 stars and 0 forks, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-13"
+ref = "hana/daily-2026-12-13"
