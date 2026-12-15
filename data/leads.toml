@@ -211,3 +211,11 @@ section = "CAN Bus Analysis"
 reason = "Opened and read 2026-12-14: MIT-licensed CAN bus analyzer for vehicle security research with a Wireshark-style GUI, tshark-style CLI and MCP server on one engine, decoding ISO-TP, UDS, OBD-II, J1939, CANopen and DBC, with bus mapping, field inference, baseline diffing, fingerprinting, an IDS layer and guarded replay. Substantial and well-documented, but created 2026-12-13 with 1 star and 0 forks, so no adoption signal yet; overlaps the listed SavvyCAN, CANExplorer and Cabana, with the integrated RE workflow as its distinct angle. Revisit once it has field use or a release track record."
 date = "2026-12-14"
 ref = "hana/daily-2026-12-14"
+
+[[lead]]
+name = "DoIPlane (doip-ecu)"
+url = "https://github.com/ErenYeager1836/doip-ecu"
+section = "Automotive Ethernet"
+reason = "Opened and read 2026-12-15: MIT-licensed DoIP (ISO 13400-2) + UDS (ISO 14229-1) diagnostic ECU server for QNX 8.0, two isolated QNX-native processes with SecurityAccess lockout and S3 session timing, verified in QEMU against a 39-check conformance suite and an independent udsoncan/doipclient client. Distinct angle (open QNX DoIP/UDS server reference and test target for a thin section), but created 2026-12-14 for the QNX Global Hackathon 2026 with 0 stars and 0 forks, so no adoption signal yet and hackathon projects often stop at submission. Revisit once it has field use or a release track record."
+date = "2026-12-15"
+ref = "hana/daily-2026-12-15"
