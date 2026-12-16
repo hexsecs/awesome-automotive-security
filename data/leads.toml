@@ -219,3 +219,11 @@ section = "Automotive Ethernet"
 reason = "Opened and read 2026-12-15: MIT-licensed DoIP (ISO 13400-2) + UDS (ISO 14229-1) diagnostic ECU server for QNX 8.0, two isolated QNX-native processes with SecurityAccess lockout and S3 session timing, verified in QEMU against a 39-check conformance suite and an independent udsoncan/doipclient client. Distinct angle (open QNX DoIP/UDS server reference and test target for a thin section), but created 2026-12-14 for the QNX Global Hackathon 2026 with 0 stars and 0 forks, so no adoption signal yet and hackathon projects often stop at submission. Revisit once it has field use or a release track record."
 date = "2026-12-15"
 ref = "hana/daily-2026-12-15"
+
+[[lead]]
+name = "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP"
+url = "https://arxiv.org/abs/2612.16775"
+section = "Research Papers"
+reason = "arXiv preprint 10 Dec 2026 (Amanor et al.): industry experience generating synthetic DoIP attack scenarios and data for automotive Ethernet intrusion detection. Abstract page opened (HTTP 200); as an unreviewed preprint it is too new to judge influence against the Research Papers bar, and no public code or dataset is linked from the abstract. Revisit once peer-reviewed or cited, or once artifacts are public."
+date = "2026-12-16"
+ref = "hana/daily-2026-12-16"
