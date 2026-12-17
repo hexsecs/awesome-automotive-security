@@ -227,3 +227,11 @@ section = "Research Papers"
 reason = "arXiv preprint 10 Dec 2026 (Amanor et al.): industry experience generating synthetic DoIP attack scenarios and data for automotive Ethernet intrusion detection. Abstract page opened (HTTP 200); as an unreviewed preprint it is too new to judge influence against the Research Papers bar, and no public code or dataset is linked from the abstract. Revisit once peer-reviewed or cited, or once artifacts are public."
 date = "2026-12-16"
 ref = "hana/daily-2026-12-16"
+
+[[lead]]
+name = "isotp-uds-c"
+url = "https://github.com/dinesh-karnati/isotp-uds-c"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-17: dependency-free C99 ISO-TP (ISO 15765-2) transport and minimal UDS (ISO 14229-1) diagnostic server for classic-CAN ECUs, no heap or OS calls, MIT-licensed, with unit tests and CI. Distinct angle (embeddable ECU-side UDS server as a fuzzing and conformance test target), but created 2026-12-15 with 0 stars and 0 forks, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-17"
+ref = "hana/daily-2026-12-17"
