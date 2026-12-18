@@ -1,6 +1,8 @@
 # Awesome Automotive Security [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 
-A curated Awesome-list for automotive security tools and knowledge. If other better lists exist, we'll try to reference them instead of duplicating work.
+A curated list of automotive security tools, research, and knowledge: CAN bus analysis, ECU firmware reverse engineering, diagnostics, RF and key fob research, infotainment, V2X, and EV charging security. If other better lists exist, we'll try to reference them instead of duplicating work.
+
+Maintained daily and validated in CI. A browsable knowledge base grown from this list lives at [hexsecs.github.io/awesome-kb](https://hexsecs.github.io/awesome-kb/automotive-security/).
 
 Suggestions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for what earns a place on the list.
 
