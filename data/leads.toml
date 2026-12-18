@@ -235,3 +235,11 @@ section = "Diagnostic Tools"
 reason = "Opened and read 2026-12-17: dependency-free C99 ISO-TP (ISO 15765-2) transport and minimal UDS (ISO 14229-1) diagnostic server for classic-CAN ECUs, no heap or OS calls, MIT-licensed, with unit tests and CI. Distinct angle (embeddable ECU-side UDS server as a fuzzing and conformance test target), but created 2026-12-15 with 0 stars and 0 forks, so no adoption signal yet. Revisit once it has field use or a release track record."
 date = "2026-12-17"
 ref = "hana/daily-2026-12-17"
+
+[[lead]]
+name = "secoc-availability"
+url = "https://github.com/44sunsetsf/secoc-availability"
+section = "Security Analysis"
+reason = "Opened and read 2026-12-18: MSc thesis simulation study (Chalmers) of AUTOSAR SecOC message availability on CAN after bus-off or receiver restart, 294,624 simulated runs across 14 CANASTA messages, six outage scenarios and 24 configurations, with an interactive explorer. Distinct angle (freshness-counter resynchronisation outage, not just forgery resistance), but created 2026-12-16 with 0 stars, 0 forks and no license, so no adoption signal yet and the thesis itself is not yet published. Revisit once the thesis is public or the work has field use."
+date = "2026-12-18"
+ref = "hana/daily-2026-12-18"
