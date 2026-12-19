@@ -243,11 +243,3 @@ section = "Security Analysis"
 reason = "Opened and read 2026-12-18: MSc thesis simulation study (Chalmers) of AUTOSAR SecOC message availability on CAN after bus-off or receiver restart, 294,624 simulated runs across 14 CANASTA messages, six outage scenarios and 24 configurations, with an interactive explorer. Distinct angle (freshness-counter resynchronisation outage, not just forgery resistance), but created 2026-12-16 with 0 stars, 0 forks and no license, so no adoption signal yet and the thesis itself is not yet published. Revisit once the thesis is public or the work has field use."
 date = "2026-12-18"
 ref = "hana/daily-2026-12-18"
-
-[[lead]]
-name = "SimEmu"
-url = "https://github.com/Matrix-aas/simemu"
-section = "Firmware and ECU Reverse Engineering"
-reason = "Suggested by its maintainer in issue #116 and opened and read 2026-12-19: Rust TriCore emulator that runs unmodified Continental SIMOS18.1 ECU firmware (plus DQ200_G2/DQ250 TCU firmware) against an EA888 Gen3 engine model, with a virtual CAN/SLCAN interface for diagnostic clients, DAMOS/A2L handling, native VAG .frf/.odx unpacking and 100 Hz synchronized recording; three releases to v0.1.2. Distinct angle (full ECU firmware emulation, complementing the listed Simos18_SBOOT and TC1791_CAN_BSL), but created 2026-11-17 with 12 stars, 2 forks and 5 commits, source-available under PolyForm Noncommercial 1.0.0 with additional terms rather than an open-source licence, and its calibration/tuning-adjacent features sit near CONTRIBUTING.md criterion 2, so it is parked for the owner's call rather than decided in a daily sweep. Revisit once it has field use or a release track record."
-date = "2026-12-19"
-ref = "#116"
