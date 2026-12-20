@@ -243,3 +243,11 @@ section = "Security Analysis"
 reason = "Opened and read 2026-12-18: MSc thesis simulation study (Chalmers) of AUTOSAR SecOC message availability on CAN after bus-off or receiver restart, 294,624 simulated runs across 14 CANASTA messages, six outage scenarios and 24 configurations, with an interactive explorer. Distinct angle (freshness-counter resynchronisation outage, not just forgery resistance), but created 2026-12-16 with 0 stars, 0 forks and no license, so no adoption signal yet and the thesis itself is not yet published. Revisit once the thesis is public or the work has field use."
 date = "2026-12-18"
 ref = "hana/daily-2026-12-18"
+
+[[lead]]
+name = "GariMoto"
+url = "https://github.com/leonkalema/garimoto"
+section = "Penetration Testing"
+reason = "Suggested in issue #119 and opened and read 2026-12-20: Apache-2.0 Python ECU penetration testing framework for UDS and DoIP over CAN, with per-finding evidence anchored to recorded bus traffic, a hash-chained audit log, UN R155 and CWE mapping, and SARIF output with CI severity gating. Distinct angle (evidence-backed diagnostic findings with compliance-mapped reporting), but created 2026-12-18 with 1 star, 0 forks, 10 commits and no releases, and the suggester states findings are validated only against the bundled virtual ECU simulator, not production hardware, so no adoption or hardware track record yet. Revisit once it has field use, releases, or bench validation."
+date = "2026-12-20"
+ref = "#119"
