@@ -244,3 +244,19 @@ reason = "Opened and read 2026-12-18: MSc thesis simulation study (Chalmers) of 
 date = "2026-12-18"
 ref = "hana/daily-2026-12-18"
 
+
+[[lead]]
+name = "DoIP Logger (doip-logger)"
+url = "https://github.com/RoopeKuisma/doip-logger"
+section = "Automotive Ethernet"
+reason = "Opened and read 2026-12-21: MIT-licensed Rust/Tauri DoIP (ISO 13400-2) and UDS (ISO 14229-1) diagnostic and high-speed data logger, with a standalone async doip-uds crate (UDP vehicle discovery, TCP routing activation, batched multi-DID reads, DTC decoding, multi-ECU simulator transport) under a desktop UI with live telemetry charting, ECU inventory and a raw UDS hex console. Distinct angle for a thin section (open DoIP logging plus simulator), but created 2026-12-18 as a single-commit import with 0 stars, 0 forks and no releases, so no adoption signal yet; its purpose is general diagnostics and logging rather than security testing, so the security-tooling case is unproven. Revisit once it has field use or a release track record."
+date = "2026-12-21"
+ref = "hana/daily-2026-12-21"
+
+[[lead]]
+name = "Automotive Security Lab"
+url = "https://github.com/ca542023/automotive-security-lab"
+section = "Learning Resources"
+reason = "Opened and read 2026-12-21: daily-updated hands-on lab log turning vehicle-security incidents and protocols into analyze-and-run labs (threat background, attack path, ISO/SAE 21434 and UNECE R155 TARA view, defensive controls, executable Python simulator and unit tests), starting with a post-quantum UDS 0x29 hybrid-authentication lab. Substantial and security-specific, but created 2026-12-19 with 0 stars, 0 forks, 4 commits and no license, so no adoption signal yet and the daily cadence is unproven. Revisit once it has a sustained run of labs, a license, or field use."
+date = "2026-12-21"
+ref = "hana/daily-2026-12-21"
