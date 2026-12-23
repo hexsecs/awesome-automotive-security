@@ -260,3 +260,11 @@ section = "Learning Resources"
 reason = "Opened and read 2026-12-21: daily-updated hands-on lab log turning vehicle-security incidents and protocols into analyze-and-run labs (threat background, attack path, ISO/SAE 21434 and UNECE R155 TARA view, defensive controls, executable Python simulator and unit tests), starting with a post-quantum UDS 0x29 hybrid-authentication lab. Substantial and security-specific, but created 2026-12-19 with 0 stars, 0 forks, 4 commits and no license, so no adoption signal yet and the daily cadence is unproven. Revisit once it has a sustained run of labs, a license, or field use."
 date = "2026-12-21"
 ref = "hana/daily-2026-12-21"
+
+[[lead]]
+name = "vehicle-diagnostics-sim"
+url = "https://github.com/polagoni-m/vehicle-diagnostics-sim"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-23: software-only EV diagnostic network in Python (BMS, traction inverter and central gateway) with UDS over ISO-TP/CAN and DoIP, XCP on Ethernet, a LIN 2.x sub-bus and a J1939 DM1 broadcaster, verified by 160 fault-injection test cases traced to 40 doorstop requirements, including SecurityAccess seed/key attempt counter and delay. Distinct angle (multi-protocol diagnostic simulator as a conformance and fuzzing test target), but created 2026-12-22 with 0 stars, 0 forks, 28 commits and no license, so no adoption signal yet; its purpose is general diagnostics rather than security testing, so the security-tooling case is unproven. Revisit once it has field use, a license, or a release track record."
+date = "2026-12-23"
+ref = "hana/daily-2026-12-23"
