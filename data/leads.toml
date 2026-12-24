@@ -268,3 +268,19 @@ section = "Diagnostic Tools"
 reason = "Opened and read 2026-12-23: software-only EV diagnostic network in Python (BMS, traction inverter and central gateway) with UDS over ISO-TP/CAN and DoIP, XCP on Ethernet, a LIN 2.x sub-bus and a J1939 DM1 broadcaster, verified by 160 fault-injection test cases traced to 40 doorstop requirements, including SecurityAccess seed/key attempt counter and delay. Distinct angle (multi-protocol diagnostic simulator as a conformance and fuzzing test target), but created 2026-12-22 with 0 stars, 0 forks, 28 commits and no license, so no adoption signal yet; its purpose is general diagnostics rather than security testing, so the security-tooling case is unproven. Revisit once it has field use, a license, or a release track record."
 date = "2026-12-23"
 ref = "hana/daily-2026-12-23"
+
+[[lead]]
+name = "can-bus-ids-tinyml"
+url = "https://github.com/wiem-arfaoui/can-bus-ids-tinyml"
+section = "CAN Bus Analysis"
+reason = "Opened and read 2026-12-24: STM32F446RE real-time CAN intrusion detector combining ID-whitelist and timing rules with a 1,441-parameter int8 neural network for forged values on legitimate IDs, trained and tested on ROAD with deduplication before splitting and limitations reported, plus SecOC-style AES-CMAC authentication, ECDSA secure boot and a live attack dashboard; the README reports 99.2% of ROAD attack frames caught at 63 microseconds per frame on-chip. Distinct angle (embedded IDS with authentication and secure boot in one open reference), but created 2026-12-21 with 0 stars, 0 forks and no license, so no adoption signal yet. Revisit once it has a license, field use or a release track record."
+date = "2026-12-24"
+ref = "hana/daily-2026-12-24"
+
+[[lead]]
+name = "Two-Stage Detection of Cyberattacks on OCPP 1.6J Electric Vehicle Charging Infrastructure Using Message-Freshness Features: A Laboratory Testbed Study"
+url = "https://www.mdpi.com/2032-6653/18/1/7"
+section = "Research Papers"
+reason = "MDPI paper published 2026-12-23: CSMS-side two-stage detection and attribution for OCPP 1.6J (SteVe CSMS plus laboratory EVSE, 6,203 labelled events from 100 sessions), where message-freshness features raised replay recall from 0% to 92.5% and session-grouped validation exposed event-level split leakage. Abstract page opened; published yesterday, so too new to judge influence against the Research Papers bar. Revisit once cited or adopted."
+date = "2026-12-24"
+ref = "hana/daily-2026-12-24"
