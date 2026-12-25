@@ -284,3 +284,19 @@ section = "Research Papers"
 reason = "MDPI paper published 2026-12-23: CSMS-side two-stage detection and attribution for OCPP 1.6J (SteVe CSMS plus laboratory EVSE, 6,203 labelled events from 100 sessions), where message-freshness features raised replay recall from 0% to 92.5% and session-grouped validation exposed event-level split leakage. Abstract page opened; published yesterday, so too new to judge influence against the Research Papers bar. Revisit once cited or adopted."
 date = "2026-12-24"
 ref = "hana/daily-2026-12-24"
+
+[[lead]]
+name = "ocpp-security-edge-gateway"
+url = "https://github.com/river-ma/ocpp-security-edge-gateway"
+section = "EV Charging Security"
+reason = "Opened and read 2026-12-25: MIT-licensed OCPP 1.6J security-monitoring edge gateway in Python, a transparent WebSocket proxy between simulated charge points and a simulated CSMS with protocol and transaction-state rules, an isolation-forest anomaly layer on metering data, SQLite audit and alerting, and a live dashboard, with automated acceptance checks. Distinct angle (defensive OCPP gateway rather than a fuzzer or emulator), but created 2026-12-24 as a single-commit import with 0 stars and 0 forks, self-described as a teaching prototype on synthetic telemetry not validated on real charging equipment, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-25"
+ref = "hana/daily-2026-12-25"
+
+[[lead]]
+name = "ARC Digital Twin"
+url = "https://github.com/Ruffzi069/ARC-DIGITAL-TWIN"
+section = "Learning Resources"
+reason = "Opened and read 2026-12-25: 2D automotive CAN security simulator and virtual ECU laboratory with a visual sedan digital twin, synthetic ECUs over Linux SocketCAN vcan, live frame monitoring, and bounded replay and injection demonstrations comparing vulnerable and protected ECU profiles. Distinct angle (visual digital twin for teaching), but created 2026-12-23 with 4 stars, 0 forks, 4 commits and no license, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has a license, field use or a release track record."
+date = "2026-12-25"
+ref = "hana/daily-2026-12-25"
