@@ -300,3 +300,19 @@ section = "Learning Resources"
 reason = "Opened and read 2026-12-25: 2D automotive CAN security simulator and virtual ECU laboratory with a visual sedan digital twin, synthetic ECUs over Linux SocketCAN vcan, live frame monitoring, and bounded replay and injection demonstrations comparing vulnerable and protected ECU profiles. Distinct angle (visual digital twin for teaching), but created 2026-12-23 with 4 stars, 0 forks, 4 commits and no license, so no adoption signal yet; overlaps ICSim's niche, which is already listed and canonical. Revisit once it has a license, field use or a release track record."
 date = "2026-12-25"
 ref = "hana/daily-2026-12-25"
+
+[[lead]]
+name = "canwhy"
+url = "https://github.com/Xeiks/canwhy"
+section = "CAN Bus Analysis"
+reason = "Opened and read 2026-12-26: MIT-licensed C++20 tool that rebuilds ISO-TP, UDS and J1939 conversations from candump logs and names each fault (missing flow control, wrong sequence, unanswered or negatively answered UDS requests including security-access refusals, J1939 transport gaps and address conflicts) with the frames involved, in text or JSON. Checked against the Linux kernel ISO-TP/J1939 stacks and Colorado State heavy-vehicle recordings (37.7M-frame log), with fuzzers and CI. Distinct angle (explaining what is missing from a log rather than decoding what is present), but created 2026-12-24 with 0 stars and 0 forks, so no adoption signal yet; its purpose is general diagnostics rather than security testing, so the security-tooling case is unproven. Revisit once it has field use or a release track record."
+date = "2026-12-26"
+ref = "hana/daily-2026-12-26"
+
+[[lead]]
+name = "ECU-in-the-Loop"
+url = "https://github.com/Modellfan/ecu-in-the-loop"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2026-12-26: GPL-3.0 bench tool that puts an unknown ECU between a scripted vehicle-network emulator and a UDS diagnostic client, comparing trouble codes before and after, with DBC revision tracking, findings with source and confidence, access tiers (listen/read/full, writing services confirmed) and an MCP server so an AI agent works through the same logged interface. Distinct angle (agent-accessible ECU bench reverse engineering with an evidence log), but created 2026-12-24 with 0 stars and 0 forks, tested only against its built-in virtual ECU and explicitly not yet with a real CAN adapter or real ECU, so no adoption or hardware track record yet. Revisit once it is bench-validated on real hardware or has field use."
+date = "2026-12-26"
+ref = "hana/daily-2026-12-26"
