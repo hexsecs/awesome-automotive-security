@@ -316,3 +316,19 @@ section = "Firmware and ECU Reverse Engineering"
 reason = "Opened and read 2026-12-26: GPL-3.0 bench tool that puts an unknown ECU between a scripted vehicle-network emulator and a UDS diagnostic client, comparing trouble codes before and after, with DBC revision tracking, findings with source and confidence, access tiers (listen/read/full, writing services confirmed) and an MCP server so an AI agent works through the same logged interface. Distinct angle (agent-accessible ECU bench reverse engineering with an evidence log), but created 2026-12-24 with 0 stars and 0 forks, tested only against its built-in virtual ECU and explicitly not yet with a real CAN adapter or real ECU, so no adoption or hardware track record yet. Revisit once it is bench-validated on real hardware or has field use."
 date = "2026-12-26"
 ref = "hana/daily-2026-12-26"
+
+[[lead]]
+name = "AegisTARA"
+url = "https://github.com/eNipu/AegisTARA"
+section = "Security Analysis"
+reason = "Opened and read 2026-12-27: offline Rust desktop and server TARA workbench with versioned risk rules, attack trees, what-if assumptions, penetration-test finding import (Excel, CSV, SARIF, JSON), PDF/Word/Excel/HTML reports, and ISO/SAE 21434 plus UN R155 data packs alongside EU Cyber Resilience Act and STRIDE packs. Distinct angle (explainable TARA with pentest evidence linked to threats and controls), but created 2026-12-26 with 0 stars and 0 forks, free-for-noncommercial licensing, and a general connected-product scope (the demo is a museum display case) rather than an automotive-only tool, so no adoption signal yet and the automotive-specific case is unproven. Revisit once it has field use in automotive work or a release track record."
+date = "2026-12-27"
+ref = "hana/daily-2026-12-27"
+
+[[lead]]
+name = "PSA NAC Emulator (psa-nac-emulator)"
+url = "https://github.com/DrumSlayers/psa-nac-emulator"
+section = "Infotainment and IVI"
+reason = "Opened and read 2026-12-27: GPL-3.0 emulator that runs a PSA/Stellantis NAC head unit's real factory programs, Android Auto service and CAN stack under QEMU from a dump of the owner's unit, with a simulated car, instrument cluster and dashboard keys, a root shell, logs, strace, a debugger and CAN record/replay/inject. Distinct angle (full IVI firmware emulation as a reverse-engineering bench), and 23 stars within two days of creation on 2026-12-25, but tested with one dump only (Peugeot 508 II, NAC Wave 4 firmware) and its headline use is developing mods rather than security testing, so the security-tooling case and breadth across firmware versions are unproven. Revisit once it has field use, more tested dumps, or a security-research track record."
+date = "2026-12-27"
+ref = "hana/daily-2026-12-27"
