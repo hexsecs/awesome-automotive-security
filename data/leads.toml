@@ -340,3 +340,27 @@ section = "Automotive Ethernet"
 reason = "Opened and read 2026-12-29: C++14 reference implementation of a SOME/IP intrusion detection and prevention agent for a zonal gateway (monitor or in-line modes, policy checks on method use, rate and end-to-end protection, libFuzzer harness, CI), published by norxs Technology LLC at version 2.1.4. Distinct angle for a thin section (open SOME/IP IDPS rather than a diagnostic client), but the repository was created 2026-12-28 with 0 stars and 0 forks, so no adoption signal yet, and it carries a custom non-commercial reference-implementation license rather than an open-source one. Revisit once it has field use or a release track record."
 date = "2026-12-29"
 ref = "hana/daily-2026-12-29"
+
+[[lead]]
+name = "Discovery 3 CAN bus research (discovery-3)"
+url = "https://github.com/jcianci12/discovery-3"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2026-12-30: Land Rover Discovery 3 (L319) diagnostic reverse engineering from the author's own vehicle, including JLR SDD EXML decryption (3DES-ECB), a diagnostic security-access algorithm, UDS DID scanning, CAN captures with a DBC, and J2534 logger/bridge sources, with a published article series. Distinct angle (JLR diagnostic file format and security access), but created 2026-12-29 with 0 stars, 0 forks and no clear license, so no adoption signal yet. Revisit once it has field use or a release track record."
+date = "2026-12-30"
+ref = "hana/daily-2026-12-30"
+
+[[lead]]
+name = "UDS Trace Viewer (uds-trace-viewer)"
+url = "https://github.com/HexDog218/uds-trace-viewer"
+section = "Diagnostic Tools"
+reason = "Opened and read 2026-12-30: MIT-licensed offline, zero-dependency Python decoder that turns Vector BLF/ASC and Wireshark pcap/pcapng captures into ISO-TP-reassembled UDS services and DoIP transactions, with a bilingual browser UI, VIN masking and CSV/HTML export. Distinct angle (offline trace decoding without CANoe), but created 2026-12-30 with 0 stars and 0 forks, so no adoption signal yet; its purpose is general diagnostics rather than security testing, so the security-tooling case is unproven. Revisit once it has field use or a release track record."
+date = "2026-12-30"
+ref = "hana/daily-2026-12-30"
+
+[[lead]]
+name = "SecOC-CAN"
+url = "https://huggingface.co/datasets/keyvan-ai/SecOC-CAN"
+section = "Datasets"
+reason = "Dataset page opened 2026-12-30: CC BY 4.0 recorded CAN traffic wrapped in AUTOSAR SecOC (classic CAN and CAN FD profiles, 218M frames, 2.1 GB) derived from six public captures, with six attack types including message suppression and masquerade by a key-holding ECU, which SecOC cannot detect by design. Distinct angle (first public SecOC-protected CAN dataset the author could find), but published 2026-12-13 with 0 downloads and 0 likes, derived rather than recorded on SecOC vehicles, and tied to a single-author research report, so no adoption signal yet. Revisit once it is used or cited by others."
+date = "2026-12-30"
+ref = "hana/daily-2026-12-30"
