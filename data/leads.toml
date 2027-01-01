@@ -364,3 +364,19 @@ section = "Datasets"
 reason = "Dataset page opened 2026-12-30: CC BY 4.0 recorded CAN traffic wrapped in AUTOSAR SecOC (classic CAN and CAN FD profiles, 218M frames, 2.1 GB) derived from six public captures, with six attack types including message suppression and masquerade by a key-holding ECU, which SecOC cannot detect by design. Distinct angle (first public SecOC-protected CAN dataset the author could find), but published 2026-12-13 with 0 downloads and 0 likes, derived rather than recorded on SecOC vehicles, and tied to a single-author research report, so no adoption signal yet. Revisit once it is used or cited by others."
 date = "2026-12-30"
 ref = "hana/daily-2026-12-30"
+
+[[lead]]
+name = "HPQC-KE/768 (hpqc-ke-768)"
+url = "https://github.com/gecsemax/hpqc-ke-768"
+section = "Security Analysis"
+reason = "Opened and read 2027-01-01: Apache-2.0 hybrid post-quantum key exchange (X25519 + ML-KEM-768, pre-shared-key authentication) for AUTOSAR SecOC over CAN FD, with protocol specification, ISO-TP mapping, computational combiner argument, and two independent machine-checked symbolic models (Tamarin and ProVerif) with verification logs and a Zenodo DOI. Distinct angle (formally verified post-quantum SecOC key establishment), but created 2026-12-31 with 0 stars and 0 forks, so no adoption signal yet and the preprint is unreviewed. Revisit once it has field use, citations, or a peer-reviewed venue."
+date = "2027-01-01"
+ref = "hana/daily-2027-01-01"
+
+[[lead]]
+name = "Volvo Sensus Lab (volvo-sensus-lab)"
+url = "https://github.com/sanchoo1/volvo-sensus-lab"
+section = "Infotainment and IVI"
+reason = "Opened and read 2027-01-01: real-car research on Volvo SPA Sensus (China-market IHU 3.2 head unit plus 8-inch DIM) with read-only DoIP/UDS diagnostic tools, OpenIHU SDK notes, and root-cause analyses of touch and video faults, all deployed by reversible USB sideloading with no factory firmware modification. Distinct angle (documented IVI internals on a real car), but created 2026-12-30 with 0 stars and 0 forks, its headline use is a custom CarPlay build rather than security testing, and it covers one regional hardware variant, so the security-tooling case and breadth are unproven. Revisit once it has field use, more variants, or a security-research track record."
+date = "2027-01-01"
+ref = "hana/daily-2027-01-01"
