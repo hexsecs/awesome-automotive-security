@@ -380,3 +380,27 @@ section = "Infotainment and IVI"
 reason = "Opened and read 2027-01-01: real-car research on Volvo SPA Sensus (China-market IHU 3.2 head unit plus 8-inch DIM) with read-only DoIP/UDS diagnostic tools, OpenIHU SDK notes, and root-cause analyses of touch and video faults, all deployed by reversible USB sideloading with no factory firmware modification. Distinct angle (documented IVI internals on a real car), but created 2026-12-30 with 0 stars and 0 forks, its headline use is a custom CarPlay build rather than security testing, and it covers one regional hardware variant, so the security-tooling case and breadth are unproven. Revisit once it has field use, more variants, or a security-research track record."
 date = "2027-01-01"
 ref = "hana/daily-2027-01-01"
+
+[[lead]]
+name = "UDS Test Lab (uds-test-lab)"
+url = "https://github.com/Spoortik-26394/uds-test-lab"
+section = "Diagnostic Tools"
+reason = "Opened and read 2027-01-02: experiment comparing four diagnostic testers (hand-written, random, state-tracking, planning) against a virtual UDS ECU with ten planted bugs, most in SecurityAccess seed/key handling (seed reuse, lockout clearing, session-change unlock), with CI and reported step counts over 200 runs. Distinct angle (measured evidence on which testing strategy finds diagnostic security bugs), but created 2026-12-31 with 0 stars, 0 forks and no license, so no adoption signal yet. Revisit once it has field use, a license, or a release track record."
+date = "2027-01-02"
+ref = "hana/daily-2027-01-02"
+
+[[lead]]
+name = "scoom-patch"
+url = "https://github.com/cbaker/scoom-patch"
+section = "Firmware and ECU Reverse Engineering"
+reason = "Opened and read 2027-01-02: AGPL-3.0 reverse-engineering and custom-patch workspace for Continental Simos 18/18.10 ECUs (TriCore TC1791), authoring no_std Rust patches transpiled to C and injected into firmware binaries, with per-patch safety proofs and a bench/on-car verification inventory (all patches still untested on hardware). Distinct angle (verified patch authoring for a listed emulator's ECU family), but created 2026-12-29 with 0 stars and 0 forks, so no adoption signal yet, and its headline use is tuning-adjacent custom patching including an immo_off patch, so the security-tooling case is unproven. Revisit once patches are bench-verified or it has field use."
+date = "2027-01-02"
+ref = "hana/daily-2027-01-02"
+
+[[lead]]
+name = "Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability"
+url = "https://arxiv.org/abs/2612.45559"
+section = "Research Papers"
+reason = "arXiv preprint 28 Dec 2026 (Kulkarni): protocol-level Monte Carlo evaluation of three coordination strategies for dynamic CAN message-identifier reconfiguration as a moving-target defence, finding all-ECU synchronisation success falls below 15% under stress. Abstract page opened (HTTP 200); as an unreviewed preprint it is too new to judge influence against the Research Papers bar, and it measures protocol consistency rather than wire timing or deployed performance. Revisit once peer-reviewed or cited."
+date = "2027-01-02"
+ref = "hana/daily-2027-01-02"
